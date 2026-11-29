@@ -14,7 +14,7 @@
  <a href="https://github.com/ferntzy">
   <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
 </a>
-<a href="https://www.linkedin.com/inrovic-kristian-laniog-5b9034373/">
+<a href="https://www.linkedin.com/in/roviclaniog/">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:rolaniog@gmail.com">
@@ -171,7 +171,7 @@ I enjoy combining technical problem-solving with creative thinking, particularly
 <a href="https://github.com/ferntzy">
   <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
 </a>
-<a href="https://www.linkedin.com/inrovic-kristian-laniog-5b9034373/">
+<a href="https://www.linkedin.com/in/roviclaniog/">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:rolaniog@gmail.com">
