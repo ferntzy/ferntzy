@@ -104,8 +104,17 @@ Features include patient, doctor, prescription, and outpatient department record
 
 ### Tools & Workflow
 
-`Git` · `GitHub` · `Postman` · `VS Code` · `cPanel` · `Cloudflare` · `Vercel` · `Trello` · `Asana`
-
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="36" alt="GitHub" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" alt="Postman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cpanel/cpanel-original.svg" width="36" alt="cPanel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="36" alt="Cloudflare" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="36" alt="Vercel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" width="36" alt="Trello" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/asana/asana-original.svg" width="36" alt="Asana" />
+</p>
 ---
 
 ## Professional Experience
@@ -171,9 +180,11 @@ I enjoy combining technical problem-solving with creative thinking, particularly
 <a href="https://github.com/ferntzy">
   <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
 </a>
+
 <a href="https://www.linkedin.com/in/roviclaniog/">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+
 <a href="mailto:rolaniog@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
 </a>
