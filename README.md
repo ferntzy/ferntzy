@@ -1,4 +1,6 @@
+
 <div align="center">
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=140&section=header&animation=fadeIn&fontColor=39d353&fontSize=36&text=ferntzy&desc=Rovic%20Kristian%20%E2%80%94%20Software%20Engineer&descAlignY=75&descSize=15" width="100%" />
 
   <a href="https://readme-typing-svg.demolab.com">
@@ -7,38 +9,53 @@
 
   <br />
 
-  **Software Engineer · Full-Stack Developer · Systems Builder**
+  **Software Engineer · Full-Stack Developer · IT Specialist**
 
   📍 Southern Leyte, Philippines
 
- <a href="https://github.com/ferntzy">
-  <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
-</a>
-<a href="https://www.linkedin.com/in/roviclaniog/">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:rolaniog@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-</a>
+  <a href="https://github.com/ferntzy">
+    <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/roviclaniog/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rolaniog@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
 </div>
 
 ---
 
 ## About Me
 
-I build software solutions that turn real-world problems into practical, usable systems.
+I'm a Software Engineer and Full-Stack Developer passionate about building practical software solutions that turn real-world problems into usable systems.
 
-My work spans full-stack web development, desktop applications, database design, API development, and business process automation.
+My work spans full-stack web development, desktop applications, database design, API development, IT infrastructure, and business process automation.
 
-I enjoy working across the entire development lifecycle, from understanding requirements and designing system architecture to implementation, deployment, and maintenance.
+I enjoy working across the entire development lifecycle, from understanding requirements and designing system architecture to implementation, deployment, troubleshooting, and maintenance.
 
-I'm particularly interested in building internal business applications, management systems, and tools that simplify everyday operations.
+I'm particularly interested in developing internal business applications, management systems, and digital tools that simplify everyday operations.
+
+I believe good software isn't just about writing code. It's about understanding problems, building solutions, and making technology work for people.
 
 > I solve problems by building software.
 
 ---
 
 ## Featured Projects
+
+### [Talking Mills — Official Company Website](https://talkingmills.com)
+
+Designed, developed, and deployed the official website of Talking Mills, featuring a responsive company landing page and an integrated online recruitment system.
+
+- Developed a public-facing company website.
+- Built an online application platform for prospective employees.
+- Integrated applicant submissions with a centralized database.
+- Implemented frontend and backend application workflows.
+- Deployed the website for public access.
+
+`Web Development` `Database Integration` `Deployment`
 
 ### [ICD-10 Coding Assistant](https://icd10-nine.vercel.app/)
 
@@ -64,8 +81,9 @@ Features include patient, doctor, prescription, and outpatient department record
 
 ### Other Development Work
 
-- **Business Process Automation** — Desktop utilities and scripts for automating repetitive administrative and data-processing tasks.
+- **TALKING MILLS IMS** — A centralized Information Management System currently under development for employee records, administrative workflows, and information management across company branches.
 - **Interactive Southern Leyte Map** — A web-based interactive mapping project built with modern frontend technologies.
+- **Business Process Automation** — Desktop utilities and scripts for automating repetitive administrative and data-processing tasks.
 
 ---
 
@@ -78,6 +96,7 @@ Features include patient, doctor, prescription, and outpatient department record
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="36" alt="PHP" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" alt="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="36" alt="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="36" alt="CSS3" />
 </p>
@@ -90,6 +109,7 @@ Features include patient, doctor, prescription, and outpatient department record
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="36" alt="Next.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="36" alt="Tailwind CSS" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="36" alt="Bootstrap" />
 </p>
 
 ### Databases & Infrastructure
@@ -110,14 +130,42 @@ Features include patient, doctor, prescription, and outpatient department record
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" alt="Postman" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="VS Code" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cpanel/cpanel-original.svg" width="36" alt="cPanel" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="36" alt="Cloudflare" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="36" alt="Vercel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" width="36" alt="Trello" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/asana/asana-original.svg" width="36" alt="Asana" />
 </p>
+
+### Other Technical Competencies
+
+- REST API Development & Integration
+- Database Design & Management
+- Desktop Application Development
+- Software Deployment & Maintenance
+- Hardware & Software Troubleshooting
+- IT Support & Infrastructure
+- Business Process Automation
+- Version Control & Collaborative Development
+
 ---
 
 ## Professional Experience
+
+### Full-Stack Software Engineer & IT Specialist — Talking Mills
+
+**2026 – Present**
+
+- **Enterprise Systems Development:** Leading the development of TALKING MILLS IMS (Information Management System), a centralized platform for managing employee records, administrative workflows, and organizational information across multiple company branches.
+- **Software Development & Automation:** Develop web applications, desktop utilities, and custom automation solutions to streamline business processes and reduce repetitive administrative tasks.
+- **IT Infrastructure & Technical Support:** Provide technical assistance, troubleshoot hardware and software issues, and maintain IT equipment and systems used by company personnel.
+- **Systems Maintenance:** Maintain, troubleshoot, and improve existing digital systems to ensure operational reliability and efficiency.
+
+### Administrative Support Staff — Leyte Baptist Hospital, Inc.
+
+**5 Months · 2026**
+
+- Handled administrative documentation and healthcare-related records.
+- Worked with hospital information systems and digital data workflows.
+- Assisted with PhilHealth-related documentation and claims processing.
+- Gained practical experience in healthcare operations and opportunities for process digitization.
 
 ### Developer Intern — CreativeDevLabs
 
@@ -127,23 +175,6 @@ Features include patient, doctor, prescription, and outpatient department record
 - Developed and integrated APIs for web-based applications.
 - Participated in collaborative Git/GitHub workflows, task management, and project coordination.
 - Worked with PHP, WordPress, and modern web development technologies.
-
-### Administrative Support Staff — Leyte Baptist Hospital, Inc.
-
-**5 months · 2026**
-
-- Handles administrative documentation and healthcare-related records.
-- Works with hospital information systems and digital data workflows.
-- Assists with PhilHealth-related documentation and claims processing.
-- Gains practical exposure to healthcare operations and opportunities for process digitization.
-
-### Fullstack Software Engineer & IT Specialist — Talking Mills
-
-**2026 - Present**
-
-- Web Development & Deployment: Designed, developed, and deployed [Talking Mills](https://talkingmills.com), the company's official website, featuring an online application system integrated with a centralized database for applicant submissions.
-- Enterprise Systems Development: Leading the development of TALKING MILLS IMS (Information Management System), a centralized platform designed to streamline employee records, administrative workflows, and information management across all company branches.
-- Develop digital tools and automation solutions to reduce repetitive tasks and improve operational efficiency.
 
 ---
 
@@ -167,7 +198,13 @@ Represented Southern Leyte State University in a regional programming competitio
 
 ## Beyond Software
 
-I also have experience in creative and technical production, including graphic design, video editing, livestream production, and event coordination.
+Beyond software development, I also have experience in creative and technical production, including:
+
+- Graphic Design & Visual Communication
+- Video Editing & Multimedia Production
+- Livestream Production
+- Event Coordination
+- Technical and Hardware Support
 
 I enjoy combining technical problem-solving with creative thinking, particularly when building interfaces and tools that people interact with every day.
 
@@ -175,18 +212,18 @@ I enjoy combining technical problem-solving with creative thinking, particularly
 
 <div align="center">
 
-**Always building. Always learning.**
+  **Always building. Always learning.**
 
-<a href="https://github.com/ferntzy">
-  <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
-</a>
+  <br />
 
-<a href="https://www.linkedin.com/in/roviclaniog/">
-  <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="mailto:rolaniog@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
-</a>
+  <a href="https://github.com/ferntzy">
+    <img src="https://img.shields.io/badge/GitHub-ferntzy-181717?style=flat&logo=github" alt="GitHub Profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/roviclaniog/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rolaniog@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 
 </div>
