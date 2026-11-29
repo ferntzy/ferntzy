@@ -126,7 +126,7 @@ Features include patient, doctor, prescription, and outpatient department record
 
 **2026 - Present**
 
-- Web Development & Deployment: Designed, developed, and deployed [Talking Mills](talkingmills.com), the company's official website, featuring an online application system integrated with a centralized database for applicant submissions.
+- Web Development & Deployment: Designed, developed, and deployed [Talking Mills](https://talkingmills.com), the company's official website, featuring an online application system integrated with a centralized database for applicant submissions.
 - Enterprise Systems Development: Leading the development of TALKING MILLS IMS (Information Management System), a centralized platform designed to streamline employee records, administrative workflows, and information management across all company branches.
 - Develop digital tools and automation solutions to reduce repetitive tasks and improve operational efficiency.
 
