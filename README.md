@@ -8,7 +8,7 @@
 
   <br /><br />
 
-  <img src="assets/pixel-scene.svg" alt="Pixel art scene: plant, cat, coffee, server and a heart" width="640" />
+  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-scene.png" alt="Pixel art scene: plant, cat, coffee, server and a heart" width="640" />
 
   <br /><br />
 
@@ -30,7 +30,7 @@
 
 ---
 
-## <img src="assets/pixel-cat.svg" width="28" alt="" /> About Me
+## <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-cat.png" width="28" alt="" /> About Me
 
 ```bash
 $ whoami
@@ -64,11 +64,10 @@ I like owning the whole lifecycle: understanding the problem, designing the arch
 
 ## 🚀 Featured Projects
 
-### <img src="assets/pixel-server.svg" width="28" alt="" /> Fern Server — Self-Hosted Infrastructure
+### <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-server.png" width="28" alt="" /> Fern Server — Self-Hosted Infrastructure
 
 My personal homelab: a Fedora Linux server that hosts databases, runs Laravel apps, and backs itself up while I sleep.
 
-- Built on an **Intel Core i5-13500T, 32GB RAM, 512GB SSD**.
 - Runs containerized **PostgreSQL** and **MariaDB** with **Podman**.
 - Serves **Laravel** apps through **Caddy** and **PHP-FPM**.
 - Secure remote access via **Tailscale VPN** and **SSH**, no open ports to the world needed.
@@ -214,7 +213,7 @@ A locally deployed desktop app that digitizes prescription management and stream
 ### Fern Server — Self-Hosted Infrastructure & Server Administration
 **Personal Homelab Project · 2026 – Present**
 
-- Designed and deployed a Fedora Linux server (Core i5-13500T, 32GB RAM, 512GB SSD).
+- Designed and deployed a Fedora Linux server for hosting databases and applications.
 - Configured containerized PostgreSQL and MariaDB databases with Podman.
 - Deployed Laravel applications using Caddy and PHP-FPM.
 - Implemented secure remote access with Tailscale VPN and SSH.
@@ -269,9 +268,9 @@ I like mixing technical problem-solving with creative thinking, especially when 
 
   <br /><br />
 
-  <img src="assets/pixel-heart.svg" width="32" alt="Pixel heart" />
-  <img src="assets/pixel-coffee.svg" width="38" alt="Pixel coffee" />
-  <img src="assets/pixel-plant.svg" width="32" alt="Pixel plant" />
+  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-heart.png" width="32" alt="Pixel heart" />
+  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-coffee.png" width="38" alt="Pixel coffee" />
+  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-plant.png" width="32" alt="Pixel plant" />
 
   <br /><br />
 
