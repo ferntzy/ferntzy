@@ -1,13 +1,16 @@
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=140&section=header&animation=fadeIn&fontColor=39d353&fontSize=36&text=ferntzy&desc=Rovic%20Kristian%20%E2%80%94%20Software%20Engineer&descAlignY=75&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:39d353&height=150&section=header&animation=fadeIn&fontColor=39d353&fontSize=40&text=ferntzy&desc=Rovic%20Kristian%20%E2%80%94%20Software%20Engineer%20%26%20Homelab%20Tinkerer&descAlignY=75&descSize=15" width="100%" />
 
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=39D353&center=true&vCenter=true&width=620&lines=Software+Engineer+%7C+Full-Stack+Developer;Web+Applications+%7C+Desktop+Applications;Laravel+%7C+React+%7C+Next.js+%7C+Python;APIs+%7C+Databases+%7C+Automation;I+solve+problems+through+software." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=39D353&center=true&vCenter=true&width=680&lines=Software+Engineer+%7C+Full-Stack+Developer;Laravel+%7C+React+%7C+Next.js+%7C+Python;Self-hosting+things+on+Fedora+(because+why+not);APIs+%7C+Databases+%7C+Automation;I+solve+problems+through+software." alt="Typing SVG" />
   </a>
 
-  <br />
+  <br /><br />
+
+  <img src="assets/pixel-scene.svg" alt="Pixel art scene: plant, cat, coffee, server and a heart" width="640" />
+
+  <br /><br />
 
   **Software Engineer · Full-Stack Developer · IT Specialist**
 
@@ -27,81 +30,109 @@
 
 ---
 
-## About Me
+## <img src="assets/pixel-cat.svg" width="28" alt="" /> About Me
 
-I'm a Software Engineer and Full-Stack Developer passionate about building practical software solutions that turn real-world problems into usable systems.
+```bash
+$ whoami
+rovic — full-stack engineer, IT specialist, and professional "have you tried turning it off and on again" enthusiast
 
-My work spans full-stack web development, desktop applications, database design, API development, IT infrastructure, and business process automation.
+$ cat focus.txt
+internal business apps · management systems · APIs · automation · self-hosted infrastructure
 
-I enjoy working across the entire development lifecycle, from understanding requirements and designing system architecture to implementation, deployment, troubleshooting, and maintenance.
+$ echo $MOTTO
+I solve problems by building software.
+```
 
-I'm particularly interested in developing internal business applications, management systems, and digital tools that simplify everyday operations.
+I build practical software that turns real-world problems into systems people actually enjoy using. My work spans full-stack web development, desktop applications, database design, API development, IT infrastructure, and business process automation.
 
-I believe good software isn't just about writing code. It's about understanding problems, building solutions, and making technology work for people.
+I like owning the whole lifecycle: understanding the problem, designing the architecture, shipping the code, deploying it, and keeping it healthy afterward. These days that also includes running my own server at home, which has taught me more about Linux permissions (and SELinux denials) than any course ever could.
 
-> I solve problems by building software.
+> Good software isn't just clean code. It's understanding the problem and making technology work for people.
 
 ---
 
-## Featured Projects
+## 🎮 Currently
+
+| | |
+|---|---|
+| 🔨 **Building** | Talking Mills IMS, a centralized information management system for multiple branches |
+| 🖥️ **Tinkering** | Fern Server, my self-hosted Fedora homelab |
+| 🌱 **Exploring** | Container workflows with Podman, and tighter backup automation |
+| 💬 **Ask me about** | Laravel, Next.js, Linux servers, healthcare software, ICD-10 coding |
+
+---
+
+## 🚀 Featured Projects
+
+### <img src="assets/pixel-server.svg" width="28" alt="" /> Fern Server — Self-Hosted Infrastructure
+
+My personal homelab: a Fedora Linux server that hosts databases, runs Laravel apps, and backs itself up while I sleep.
+
+- Built on an **Intel Core i5-13500T, 32GB RAM, 512GB SSD**.
+- Runs containerized **PostgreSQL** and **MariaDB** with **Podman**.
+- Serves **Laravel** apps through **Caddy** and **PHP-FPM**.
+- Secure remote access via **Tailscale VPN** and **SSH**, no open ports to the world needed.
+- **Samba** network storage with seamless Windows-to-server file sharing.
+- Automated database and application backups using **Bash** and **systemd timers**.
+- Hardened with **firewalld**, **SELinux** policies, and carefully managed storage volumes and permissions.
+
+`Fedora Server` `Podman` `PostgreSQL` `MariaDB` `Caddy` `Tailscale` `Samba` `Bash` `systemd`
 
 ### [Talking Mills — Official Company Website](https://talkingmills.com)
 
-Designed, developed, and deployed the official website of Talking Mills, featuring a responsive company landing page and an integrated online recruitment system.
+Designed, developed, and deployed the company's official website, including an integrated online recruitment system.
 
-- Developed a public-facing company website.
-- Built an online application platform for prospective employees.
+- Built a responsive public-facing site and an applicant submission platform.
 - Integrated applicant submissions with a centralized database.
-- Implemented frontend and backend application workflows.
-- Deployed the website for public access.
+- Implemented frontend and backend workflows, then deployed for public access.
 
 `Web Development` `Database Integration` `Deployment`
 
+### Talking Mills IMS *(in development)*
+
+A centralized Information Management System for employee records, administrative workflows, and operations across company branches.
+
 ### [ICD-10 Coding Assistant](https://icd10-nine.vercel.app/)
 
-An AI-assisted ICD-10 coding application designed to simplify medical code lookup and support healthcare-related coding workflows.
+An AI-assisted ICD-10 coding app that simplifies medical code lookup and supports healthcare coding workflows.
 
 `Next.js` `TypeScript` `Vercel` `Upstash Redis`
 
 ### [SEMIS — Student Events Management Information System](https://github.com/ferntzy/SLSU-SDSO-CAPSTONE-SYSTEM)
 
-A university event management system designed to digitize event proposals, approval workflows, venue reservations, scheduling, and event documentation.
-
-Developed as the primary programmer for the capstone project.
+A university event management system that digitizes event proposals, approval workflows, venue reservations, scheduling, and documentation. I was the primary programmer on this capstone project.
 
 `Laravel` `PHP` `MySQL` `JavaScript` `Blade`
 
 ### eReseta — Prescription Management System
 
-A locally deployed desktop application developed to digitize prescription management and streamline hospital workflows.
-
-Features include patient, doctor, prescription, and outpatient department records, PDF generation, and local data management.
+A locally deployed desktop app that digitizes prescription management and streamlines hospital workflows, with patient, doctor, prescription, and outpatient department records, PDF generation, and local data management.
 
 `Python` `Tkinter` `SQLite` `ReportLab`
 
-### Other Development Work
+### Other Builds
 
-- **TALKING MILLS IMS** — A centralized Information Management System currently under development for employee records, administrative workflows, and information management across company branches.
-- **Interactive Southern Leyte Map** — A web-based interactive mapping project built with modern frontend technologies.
-- **Business Process Automation** — Desktop utilities and scripts for automating repetitive administrative and data-processing tasks.
+- **Interactive Southern Leyte Map**: a web-based interactive map built with modern frontend tools.
+- **Business Process Automation**: desktop utilities and scripts that retire repetitive admin and data-processing chores.
 
 ---
 
-## Technical Skills
+## 🧰 Tech Stack
 
-### Programming Languages
+**Languages**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" alt="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="36" alt="PHP" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="36" alt="Bash" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" alt="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="36" alt="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="36" alt="CSS3" />
 </p>
 
-### Frameworks & Development
+**Frameworks**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="36" alt="Laravel" />
@@ -112,107 +143,139 @@ Features include patient, doctor, prescription, and outpatient department record
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="36" alt="Bootstrap" />
 </p>
 
-### Databases & Infrastructure
+**Databases**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" alt="MySQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="36" alt="MariaDB" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="36" alt="SQLite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="36" alt="Vercel" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="36" alt="Cloudflare" />
 </p>
 
-### Tools & Workflow
+**Linux, Infrastructure & Hosting**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" width="36" alt="Fedora" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="36" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/podman/podman-original.svg" width="36" alt="Podman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" width="36" alt="Vercel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="36" alt="Cloudflare" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cpanel/cpanel-original.svg" width="36" alt="cPanel" />
+</p>
+
+<img src="https://img.shields.io/badge/Caddy-00ADD8?style=flat-square&logo=caddy&logoColor=white" alt="Caddy" />
+<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
+<img src="https://img.shields.io/badge/SELinux-0d1117?style=flat-square&logo=redhat&logoColor=EE0000" alt="SELinux" />
+<img src="https://img.shields.io/badge/Samba-CC0000?style=flat-square" alt="Samba" />
+<img src="https://img.shields.io/badge/systemd-39d353?style=flat-square&logoColor=white" alt="systemd" />
+
+**Tools & Workflow**
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="36" alt="GitHub" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="36" alt="Postman" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cpanel/cpanel-original.svg" width="36" alt="cPanel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-original.svg" width="36" alt="Trello" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/asana/asana-original.svg" width="36" alt="Asana" />
 </p>
 
-### Other Technical Competencies
+<details>
+<summary><b>More technical competencies</b></summary>
 
-- REST API Development & Integration
-- Database Design & Management
-- Desktop Application Development
-- Software Deployment & Maintenance
-- Hardware & Software Troubleshooting
-- IT Support & Infrastructure
-- Business Process Automation
-- Version Control & Collaborative Development
+<br />
+
+| Area | What I work with |
+|---|---|
+| **Linux Administration** | Fedora Server, Linux CLI, systemd, Cockpit |
+| **Containerization** | Podman, container management |
+| **Web Server & Hosting** | Caddy, PHP-FPM, Laravel deployment |
+| **Networking** | Tailscale, SSH, Samba, TCP/IP |
+| **Security** | SELinux, firewalld, access control |
+| **Storage & Backup** | LVM, XFS, NAS, CIFS/SMB, Bash automation |
+| **Deployment** | Git, GitHub, self-hosted application deployment |
+| **Software** | REST API development & integration, database design, desktop apps, ICD-10 coding |
+| **Support** | Hardware & software troubleshooting, IT support |
+
+</details>
 
 ---
 
-## Professional Experience
+## 💼 Professional Experience
 
 ### Full-Stack Software Engineer & IT Specialist — Talking Mills
-
 **2026 – Present**
 
-- **Enterprise Systems Development:** Leading the development of TALKING MILLS IMS (Information Management System), a centralized platform for managing employee records, administrative workflows, and organizational information across multiple company branches.
-- **Software Development & Automation:** Develop web applications, desktop utilities, and custom automation solutions to streamline business processes and reduce repetitive administrative tasks.
-- **IT Infrastructure & Technical Support:** Provide technical assistance, troubleshoot hardware and software issues, and maintain IT equipment and systems used by company personnel.
-- **Systems Maintenance:** Maintain, troubleshoot, and improve existing digital systems to ensure operational reliability and efficiency.
+- **Web Development:** Designed, built, and deployed the official [talkingmills.com](https://talkingmills.com), including an applicant submission system integrated with the database.
+- **Enterprise Systems:** Leading development of **Talking Mills IMS**, which centralizes employee information and operations across branches.
+- **Automation:** Build web apps, desktop utilities, and custom scripts that cut down repetitive administrative work.
+- **IT Support & Infrastructure:** Maintain and troubleshoot company software, hardware, and IT infrastructure supporting teachers and staff.
+
+### Fern Server — Self-Hosted Infrastructure & Server Administration
+**Personal Homelab Project · 2026 – Present**
+
+- Designed and deployed a Fedora Linux server (Core i5-13500T, 32GB RAM, 512GB SSD).
+- Configured containerized PostgreSQL and MariaDB databases with Podman.
+- Deployed Laravel applications using Caddy and PHP-FPM.
+- Implemented secure remote access with Tailscale VPN and SSH.
+- Set up Samba network storage and Windows-to-server file sharing.
+- Built automated database and application backups with Bash and systemd timers.
+- Managed services, storage volumes, firewall rules, SELinux policies, and permissions.
 
 ### Administrative Support Staff — Leyte Baptist Hospital, Inc.
-
 **5 Months · 2026**
 
 - Handled administrative documentation and healthcare-related records.
 - Worked with hospital information systems and digital data workflows.
 - Assisted with PhilHealth-related documentation and claims processing.
-- Gained practical experience in healthcare operations and opportunities for process digitization.
+- Gained first-hand insight into healthcare operations and where digitization helps most.
 
 ### Developer Intern — CreativeDevLabs
-
 **600 Hours · 2026**
 
-- Collaborated on web development projects involving frontend implementation, backend development, and database integration.
+- Collaborated on web projects spanning frontend, backend, and database integration.
 - Developed and integrated APIs for web-based applications.
-- Participated in collaborative Git/GitHub workflows, task management, and project coordination.
-- Worked with PHP, WordPress, and modern web development technologies.
+- Worked in collaborative Git/GitHub workflows with task management and project coordination.
+- Used PHP, WordPress, and modern web technologies.
 
 ---
 
-## Competitions & Achievements
+## 🏆 Competitions & Achievements
 
-### 2nd Place — 2nd Eastern Visayas Coding Olympics (2024)
-
-Represented Southern Leyte State University in a regional programming competition using Java.
-
-### HackForGov — Region VIII
-
-- Participant, 2nd HackForGov Competition.
-- Participant, 3rd HackForGov Competition.
-- Competed in cybersecurity-focused challenges, including cryptography and reverse engineering.
-
-### CodeChum National Programming Challenge
-
-- Advanced to Round 2.
+- 🥈 **2nd Place, 2nd Eastern Visayas Coding Olympics (2024):** represented Southern Leyte State University in a regional programming competition using Java.
+- 🔐 **HackForGov, Region VIII:** participated in the 2nd and 3rd competitions, tackling cybersecurity challenges like cryptography and reverse engineering.
+- 💻 **CodeChum National Programming Challenge:** advanced to Round 2.
 
 ---
 
-## Beyond Software
+## 🎨 Beyond Software
 
-Beyond software development, I also have experience in creative and technical production, including:
+When I'm not shipping code, I'm usually making something look or sound good:
 
-- Graphic Design & Visual Communication
-- Video Editing & Multimedia Production
-- Livestream Production
-- Event Coordination
-- Technical and Hardware Support
+- 🎨 Graphic design & visual communication
+- 🎬 Video editing & multimedia production
+- 📡 Livestream production
+- 🎪 Event coordination
+- 🔧 Technical & hardware support
 
-I enjoy combining technical problem-solving with creative thinking, particularly when building interfaces and tools that people interact with every day.
+I like mixing technical problem-solving with creative thinking, especially when building interfaces and tools people use every day. (Yes, I did put pixel art in my README. No, I will not be taking questions.)
 
 ---
 
 <div align="center">
 
-  **Always building. Always learning.**
+  <img src="https://github-readme-stats.vercel.app/api?username=ferntzy&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ferntzy&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" height="165" alt="Top languages" />
+
+  <br /><br />
+
+  <img src="assets/pixel-heart.svg" width="32" alt="Pixel heart" />
+  <img src="assets/pixel-coffee.svg" width="38" alt="Pixel coffee" />
+  <img src="assets/pixel-plant.svg" width="32" alt="Pixel plant" />
+
+  <br /><br />
+
+  **Always building. Always learning. Occasionally rebooting the server.**
 
   <br />
 
