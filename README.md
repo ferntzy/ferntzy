@@ -8,7 +8,7 @@
 
   <br /><br />
 
-  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-scene.png" alt="Pixel art scene: plant, cat, coffee, server and a heart" width="640" />
+  <p align="center">⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬛🟧🟧⬛⬛⬛⬛⬛⬛🟧🟧⬛⬛<br>⬛⬛🟧🟧🟥⬛⬛⬛⬛🟥🟧🟧⬛⬛<br>⬛⬛🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛<br>⬛⬛🟧⬛🟧🟧🟧🟧🟧🟧⬛🟧⬛⬛<br>⬛⬛🟧🟧🟧🟧🟧🟥🟧🟧🟧🟧⬛⬛<br>⬛⬛🟧⬜⬜🟧🟧🟧🟧🟧⬜⬜🟧⬛<br>⬛⬛🟧🟧⬜⬜⬜⬜⬜⬜⬜🟧🟧⬛<br>⬛⬛🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛<br>⬛⬛⬛⬛🟧🟧🟧🟧🟧🟧⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</p>
 
   <br /><br />
 
@@ -30,7 +30,7 @@
 
 ---
 
-## <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-cat.png" width="28" alt="" /> About Me
+## 🐱 About Me
 
 ```bash
 $ whoami
@@ -64,7 +64,7 @@ I like owning the whole lifecycle: understanding the problem, designing the arch
 
 ## 🚀 Featured Projects
 
-### <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-server.png" width="28" alt="" /> Fern Server — Self-Hosted Infrastructure
+### 🖥️ Fern Server — Self-Hosted Infrastructure
 
 My personal homelab: a Fedora Linux server that hosts databases, runs Laravel apps, and backs itself up while I sleep.
 
@@ -268,9 +268,11 @@ I like mixing technical problem-solving with creative thinking, especially when 
 
   <br /><br />
 
-  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-heart.png" width="32" alt="Pixel heart" />
-  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-coffee.png" width="38" alt="Pixel coffee" />
-  <img src="https://raw.githubusercontent.com/ferntzy/ferntzy/main/assets/pixel-plant.png" width="32" alt="Pixel plant" />
+  <table align="center"><tr>
+    <td align="center">⬛⬛⬛⬜⬛⬛⬜⬛⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬜⬛⬛⬜⬛⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬛🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛⬛<br>⬛⬛🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛⬛<br>⬛⬛🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛⬛<br>⬛⬛🟩🟩🟩🟩🟩🟩🟩🟩⬛⬛⬛<br>⬛⬛⬛🟩🟩🟩🟩🟩🟩⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</td>
+    <td align="center">⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛<br>⬛⬜🟦🟦🟦🟦🟦🟦🟦🟩⬜🟨⬜⬛<br>⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬜🟦🟦🟦🟦🟦🟦🟦🟩⬜🟨⬜⬛<br>⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬜🟦🟦🟦🟦🟦🟦🟦🟩⬜⬜⬜⬛<br>⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</td>
+    <td align="center">⬛⬛⬛🟩⬛⬛⬛🟩⬛⬛⬛<br>⬛⬛🟩🟩🟩⬛🟩🟩🟩⬛⬛<br>⬛🟩🟩🟩🟩🟩🟩🟩🟩🟩⬛<br>⬛⬛🟩🟩🟩🟩🟩🟩🟩⬛⬛<br>⬛⬛⬛⬛🟩🟩🟩⬛⬛⬛⬛<br>⬛⬛⬛⬛🟩🟩🟩⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br>⬛⬛⬛🟫🟫🟫🟫🟫⬛⬛⬛<br>⬛⬛⬛⬛🟫🟫🟫⬛⬛⬛⬛<br>⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛</td>
+  </tr></table>
 
   <br /><br />
 
